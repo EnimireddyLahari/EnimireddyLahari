@@ -14,19 +14,6 @@ Welcome to my GitHub profile! I'm a Computer Science and Engineering graduate pa
 ---
 
 ## 🛠️ Technical Skills
-Programming Languages: Java, Python
-
-Web Technologies: HTML, CSS
-
-Database: SQL
-
-Libraries: NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn
-
-Deep Learning: TensorFlow, Keras
-
-Tools: Eclipse IDE, VS Code, Jupyter Notebook, Google Colab
-
-Core Concepts: Object-Oriented Programming (OOP), Data Structures, DBMS
 
 **Programming Languages**
 - Java, Python
