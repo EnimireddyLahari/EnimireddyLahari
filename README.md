@@ -92,7 +92,7 @@ Welcome to my GitHub profile! I'm a Computer Science and Engineering graduate pa
 ---
 
 ## 🎓 Education
-- B.Tech – Computer Science and Engineering   KITS Akshar Institute of Technology    2022 – 2026 | CGPA: 9.12/10
+- B.Tech – Computer Science and Engineering - KITS Akshar Institute of Technology ,   2022 – 2026 | CGPA: 9.12/10
 
 ---
 
