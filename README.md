@@ -95,7 +95,7 @@ Welcome to my GitHub profile! I'm a Computer Science and Engineering graduate pa
 ## 📫 Connect With Me
 
 - **Email:** laharienimireddy@gmail.com
-- **LinkedIn:** [https://www.linkedin.com/in/lahari-enimireddy-04178030a](#)
+- **LinkedIn:** [https://www.linkedin.com/in/lahari-enimireddy-04178030a](https://www.linkedin.com/in/lahari-enimireddy-04178030a)
 - **GitHub:** [EnimireddyLahari](https://github.com/EnimireddyLahari)
 
 ---
