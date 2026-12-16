@@ -57,9 +57,17 @@ Welcome to my GitHub profile! I'm a Computer Science and Engineering graduate pa
 
 ## 💼 Training & Internships
 
-- **Technical Training – Codegnan:** Core Java, OOP concepts, and programming practice.
-- **AI & ML Engineer Intern – IIDT Blackbucks:** Machine Learning fundamentals and Python.
-- **Python Full Stack Development Intern – IIDT Blackbucks:** Python, HTML, CSS, and practical exercises.
+- **Technical Training – Codegnan:**
+- Undergoing hands-on training in Core Java.
+- Practicing programming fundamentals and OOP concepts.
+- Solving Java coding problems to improve logical thinking and problem-solving skills.Core Java, OOP concepts, and programming practice.
+- **AI & ML Engineer Intern – IIDT Blackbucks:**
+-  Gained practical exposure to AI and ML concepts.
+-  Worked with Python, data processing, and machine learning fundamentals.
+- **Python Full Stack Development Intern – IIDT Blackbucks:**
+- Completed foundational training in Python full-stack development.
+- Gained hands-on exposure to Python, HTML, and CSS.
+
 
 ---
 
@@ -73,72 +81,7 @@ Welcome to my GitHub profile! I'm a Computer Science and Engineering graduate pa
 
 ---
 
-## 🏆 Programming Languages: Java, Python
-
-Web Technologies: HTML, CSS
-
-Database: SQL
-
-Libraries: NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn
-
-Deep Learning: TensorFlow, Keras
-
-Tools: Eclipse IDE, VS Code, Jupyter Notebook, Google Colab
-
-Core Concepts: Object-Oriented Programming (OOP), Data Structures, DBMS
-
-🚀 Projects
-
-1. Handwritten Alphanumeric Recognition Using Deep Learning
-
-Developed a deep learning-based application to recognize handwritten digits and alphabets using the EMNIST dataset.
-
-Implemented CNN and CRNN models for recognizing single and multiple handwritten characters.
-
-Applied image preprocessing and ROI segmentation using OpenCV.
-
-Integrated trained deep learning models with a Flask web application for real-time predictions.
-
-Technologies: Python, TensorFlow, Keras, CNN, CRNN, OpenCV, Flask, EMNIST.
-
-2. Smart Commute Bus – Upgrade Your Commute
-
-Developed an IoT-based Smart Commute Bus system using Arduino to improve passenger safety.
-
-Implemented passenger detection, counting, and capacity monitoring.
-
-Integrated automatic door control using IR sensors and servo motors.
-
-Used ultrasonic sensors for obstacle detection and buzzer alerts.
-
-Implemented GSM-based communication for passenger updates.
-
-Technologies: Arduino IDE, IR Sensor, Ultrasonic Sensor, Servo Motor, GSM Module, Buzzer, L298N Motor Driver.
-
-💼 Training & Internships
-
-Technical Training – Codegnan
-
-Undergoing hands-on training in Core Java.
-
-Practicing programming fundamentals and OOP concepts.
-
-Solving Java coding problems to improve logical thinking and problem-solving skills.
-
-Artificial Intelligence and Machine Learning Engineer Intern – IIDT Blackbucks
-
-Gained practical exposure to AI and ML concepts.
-
-Worked with Python, data processing, and machine learning fundamentals.
-
-Python Full Stack Development Intern – IIDT Blackbucks
-
-Completed foundational training in Python full-stack development.
-
-Gained hands-on exposure to Python, HTML, and CSS.
-
-
-🏆 **Achievements & Extracurricular Activities**
+## 🏆 Achievements & Extracurricular Activities
 
 * Academic Topper – 2nd Year B.Tech.
 * Secured 7th Place in an IoT-Based Hackathon organized by Make Skilled.
@@ -146,7 +89,9 @@ Gained hands-on exposure to Python, HTML, and CSS.
 * Won First Place in Badminton three times at Zonal Level.
 * First Place in District-Level Drawing Competition.
 
-**🎓 Education**
+---
+
+## 🎓 Education
 B.Tech – Computer Science and Engineering
 KITS Akshar Institute of Technology
 2022 – 2026 | CGPA: 9.12/10
