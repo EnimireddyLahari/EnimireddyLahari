@@ -61,10 +61,10 @@ Welcome to my GitHub profile! I'm a Computer Science and Engineering graduate pa
 - Undergoing hands-on training in Core Java.
 - Practicing programming fundamentals and OOP concepts.
 - Solving Java coding problems to improve logical thinking and problem-solving skills.Core Java, OOP concepts, and programming practice.
-****AI & ML Engineer Intern – IIDT Blackbucks:****
+  **AI & ML Engineer Intern – IIDT Blackbucks:**
 -  Gained practical exposure to AI and ML concepts.
 -  Worked with Python, data processing, and machine learning fundamentals.
-****Python Full Stack Development Intern – IIDT Blackbucks:****
+   **Python Full Stack Development Intern – IIDT Blackbucks:**
 - Completed foundational training in Python full-stack development.
 - Gained hands-on exposure to Python, HTML, and CSS.
 
